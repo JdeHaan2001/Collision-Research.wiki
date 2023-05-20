@@ -5,4 +5,11 @@ When you are working on a 3D game in Unity that uses physics, it is important to
 Unity version: 2021.3.15f1
 IDE: Visual Studio 2019
 ## PC Specs
+* Cooler Master Hyper 212 EVO
+* Gigabyte GeForce GTX 1070 G1 Gaming
+* Intel Core i5 8600K
+* MSI Z370-A PRO
+* Samsung 850 EVO 250GB
+* Western Digital Blue WD10EZEX 1TB
+* Seasonic M12II EVO 620W
 # Sources
