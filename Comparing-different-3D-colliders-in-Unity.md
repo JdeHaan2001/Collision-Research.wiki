@@ -20,5 +20,28 @@ I will be comparing different types of 3d colliders in Unity, to see how they af
 * Western Digital Blue WD10EZEX 1TB
 * Seasonic M12II EVO 620W
 
+# Method
+
+# Testing
+## Test 1
+* Amount of objects: 100
+* Type of object: Cube
+* Type of Unity collider: Box Collider
+* Type of self made collision detection: AABB
+* Are objects moving: No
+
+## Test 2
+* Amount of objects: 100
+* Type of object: Sphere
+* Type of Unity collider: Sphere Collider
+* Type of self made collision detection: Circle
+* Are objects moving: No
+
+# Analysis
+
+# Conclusion
+
+# Tutorials
+* [Exporting Data to Excel](https://www.youtube.com/watch?v=sU_Y2g1Nidk&t)
 # Sources
 * [https://docs.unity3d.com/Manual/CollidersOverview.html](https://docs.unity3d.com/Manual/CollidersOverview.html)
