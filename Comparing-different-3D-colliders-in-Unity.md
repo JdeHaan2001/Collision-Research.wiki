@@ -43,5 +43,6 @@ I will be comparing different types of 3d colliders in Unity, to see how they af
 
 # Tutorials
 * [Exporting Data to Excel](https://www.youtube.com/watch?v=sU_Y2g1Nidk&t)
+* [Custom Inspector Unity documentation](https://docs.unity3d.com/Manual/editor-CustomEditors.html)
 # Sources
 * [https://docs.unity3d.com/Manual/CollidersOverview.html](https://docs.unity3d.com/Manual/CollidersOverview.html)
