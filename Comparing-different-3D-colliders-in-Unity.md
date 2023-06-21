@@ -27,19 +27,27 @@ Four tests will be conducted, one for each collision type (AABB, sphere, box col
 
 //Explain what data will be tracked
 
-## Test 1
+## First Tests
+
+### Test 1
+* Amount of objects: 2
+* Type of object: Cube
+* Type of collider: Box Collider
+
+### Test 2
+* Amount of objects: 50
+* Type of object: Cube
+* Type of collider: Box Collider
+
+### Test 3
 * Amount of objects: 100
 * Type of object: Cube
-* Type of Unity collider: Box Collider
-* Type of self made collision detection: AABB
-* Are objects moving: No
+* Type of collider: Box Collider
 
-## Test 2
-* Amount of objects: 100
-* Type of object: Sphere
-* Type of Unity collider: Sphere Collider
-* Type of self made collision detection: Circle
-* Are objects moving: No
+### Test 4
+* Amount of objects: 500
+* Type of object: Cube
+* Type of collider: Box Collider
 
 # Analysis
 
