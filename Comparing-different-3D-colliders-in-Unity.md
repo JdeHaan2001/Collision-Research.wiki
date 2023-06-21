@@ -30,7 +30,7 @@ Four tests will be conducted, one for each collision type (AABB, sphere, box col
 ## First Tests
 
 ### Test 1
-* Amount of objects: 2      * Test
+* Amount of objects: 2
 * Type of object: Cube
 * Type of collider: Box Collider
 
