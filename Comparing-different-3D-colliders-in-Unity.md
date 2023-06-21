@@ -50,7 +50,7 @@ Four tests will be conducted, one for each collision type (AABB, sphere, box col
 * Type of collider: Box Collider
 
 ### Test 5
-* Amount of objects: 500
+* Amount of objects: 1000
 * Type of object: Cube
 * Type of collider: Box Collider
 # Analysis
