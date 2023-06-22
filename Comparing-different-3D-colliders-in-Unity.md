@@ -65,8 +65,6 @@ The base test was a test done to set a baseline for the other tests. The scene, 
 The base test had an average FPS of 387.2052 frames and an average frame length of 0.002628 seconds.
 
 ## Test session 1
-In the first test cubes with the Unity box collider were used. What can be notices in the test results, is that in the first 3 frames the FPS was almost never above 100 frames. Even if it did go over 100 frames it was only by a couple of frames more.
-
 ### Average FPS
 Looking at the first three tests with 2, 50, and 100 objects you can see that the average FPS stays about the same. There is a difference of about 2 frames between the average FPS with 2 objects and with 100 objects. In test four the FPS drops with about 25 FPS and in test five the FPS drops even further with about 32 frames, compared to test number four.
 
@@ -80,7 +78,7 @@ This result is about the same as the average FPS. The first three tests with two
 ### Average FPS
 This test result was quite surprising. In the second test with 50 objects, the average FPS is more than 50 frames lower than the first test and it is 36 frames lower than the third test. At the beginning of testing it was assumed that the average FPS would be a little bit lower with a difference of maybe 5 fps, so it is surprising that the second test had an average FPS that was 50 frames lower than the first test.
 
-The result of the last two test was as expected an basically the same as with test session 1. The average FPS went down noticeably when there were 500 and 1000 objects in the scene.
+The result of the last two tests was as expected and basically the same as with test session 1. The average FPS went down noticeably when there were 500 and 1000 objects in the scene.
 
 ### Average Frame Length
 The average frame length has the same result as the average FPS of the first test. The frame length went up with about 0.0004 seconds in the second test with 50 objects in the scene and it went down again in the third test with 100 objects in the scene.
@@ -100,7 +98,7 @@ The test results of this test session was to be expected after doing the third t
 Again, the average frame length is conform with the average FPS. The more objects in the scene, the longer the frame length. The frame length went from 0.0027 seconds in the first test to 0.4804 seconds in the last test.
 
 # Conclusion
-Based on the results from 21 tests from four test sessions, one can conclude that the Unity colliders are more efficient than custom scripts with simple custom made AABB or Sphere colliders. There are still a lot of ways to improve the custom collision detection scripts. For example, by improving the way the script get references to all the other objects it needs to check for a collision, and the script can also be improved by checking if there is already a check for collision. That way it would reduce the amount of needed collision checks, since two objects would not both check for a collision but only one would.
+Based on the results from 21 tests from four test sessions, one can conclude that the Unity colliders are more efficient than custom scripts with simple custom made AABB or Sphere colliders. There are still a lot of ways to improve the custom collision detection scripts. For example, by improving the way the script gets references to all the other objects it needs to check for a collision, and the script can also be improved by checking if there is already a check for collision. That way it would reduce the amount of needed collision checks, since two objects would not both check for a collision but only one would.
 
 # Excel Documents
 ## Base Test
