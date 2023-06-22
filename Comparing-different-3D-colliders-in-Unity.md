@@ -25,34 +25,19 @@ I will be comparing different types of 3d colliders in Unity, to see how they af
 # Testing
 In total, four tests will be conducted. One test per collision type (Unity box collider, Unity sphere collider, custom AABB, and custom sphere collision). The Unity box collider and custom AABB will be tested on 3D cubes, and the Unity sphere collider and custom sphere collision will be tested on 3D spheres.
 
-***
+During these tests, 1000 frames will be recorded for the FPS and the frame length (in seconds) during the frame. For example, recorded frame number 83 could have an FPS of 376.985 and a frame length of 0.02671 seconds. All this data will be stored in a .csv file. After a test is done, the average FPS and frame length will be calculated and that data will be stored in a different .csv file for an easy overview of all the tests.
 
-## First Tests
+## Results
+### Test 0: Base test without any objects and colliders
 
-### Test 1
-* Amount of objects: 2
-* Type of object: Cube
-* Type of collider: Box Collider
+### Test 1: Cube with Unity box collider
 
-### Test 2
-* Amount of objects: 50
-* Type of object: Cube
-* Type of collider: Box Collider
+### Test 2: Sphere with Unity sphere collider
 
-### Test 3
-* Amount of objects: 100
-* Type of object: Cube
-* Type of collider: Box Collider
+### Test 3: Cube with custom AABB collision detection
 
-### Test 4
-* Amount of objects: 500
-* Type of object: Cube
-* Type of collider: Box Collider
+### Test 4: Sphere with custom sphere collision detection
 
-### Test 5
-* Amount of objects: 1000
-* Type of object: Cube
-* Type of collider: Box Collider
 # Analysis
 
 # Conclusion
