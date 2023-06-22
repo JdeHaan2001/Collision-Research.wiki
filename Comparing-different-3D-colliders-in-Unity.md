@@ -29,6 +29,8 @@ During these tests, 1000 frames will be recorded for the FPS and the frame lengt
 
 ## Results
 ### Test 0: Base test without any objects and colliders
+![BaseTestFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/b0659056-c247-43a1-b185-7d75d17fcd31)
+![BaseTestFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/3526ef2d-d9c0-4936-aa9b-58a6c02ff77b)
 
 ### Test 1: Cube with Unity box collider
 
