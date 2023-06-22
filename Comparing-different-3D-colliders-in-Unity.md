@@ -11,7 +11,7 @@ I will be comparing different types of 3d colliders in Unity, to see how they af
 * Unity version: 2021.3.15f1
 * IDE: Visual Studio 2019
 
-## PC Specs
+### PC Specs
 * Cooler Master Hyper 212 EVO
 * Gigabyte GeForce GTX 1070 G1 Gaming
 * Intel Core i5 8600K
