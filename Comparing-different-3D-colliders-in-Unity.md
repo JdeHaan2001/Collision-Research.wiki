@@ -64,7 +64,7 @@ The base test was a test done to set a baseline for the other tests. The scene, 
 
 The base test had an average FPS of 387.2052 frames and an average frame length of 0.002628 seconds.
 
-## Test 1
+## Test session 1
 In the first test cubes with the Unity box collider were used. What can be notices in the test results, is that in the first 3 frames the FPS was almost never above 100 frames. Even if it did go over 100 frames it was only by a couple of frames more.
 
 ### Average FPS
@@ -75,9 +75,21 @@ These results are to be expected, the more colliders in the scene the more the p
 ### Average Frame Length
 This result is about the same as the average FPS. The first three tests with two, 50, and 100 objects only have a small difference in frame length. Again, a more noticeable difference can bee seen with test four where there are 500 objects in the scene. The difference in average frame length in test one and five are not that big since it is only a difference of 0.0006 seconds.
 
-## Test 2
-## Test 3
-## Test 4
+## Test session 2
+
+### Average FPS
+This test result was quite surprising. In the second test with 50 objects, the average FPS is more than 50 frames lower than the first test and it is 36 frames lower than the third test. At the beginning of testing it was assumed that the average FPS would be a little bit lower with a difference of maybe 5 fps, so it is surprising that the second test had an average FPS that was 50 frames lower than the first test.
+
+The result of the last two test was as expected an basically the same as with test session 1. The average FPS went down noticeably when there were 500 and 1000 objects in the scene.
+
+### Average Frame Length
+The average frame length has the same result as the average FPS of the first test. The frame length went up with about 0.0004 seconds in the second test with 50 objects in the scene and it went down again in the third test with 100 objects in the scene.
+
+## Test session 3
+### Average FPS
+### Average Frame length
+
+## Test session 4
 
 # Conclusion
 
