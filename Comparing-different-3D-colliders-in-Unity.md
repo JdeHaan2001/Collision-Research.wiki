@@ -29,8 +29,8 @@ Unity has a lot of different types of colliders, for 3D the most commonly used c
 ## AABB
 Axis-Aligned Bounding Boxes (AABB) collision detection is one of the easiest algorithms to determine if two (or more) game objects are overlapping or not. The collision detection consist of wrapping game objects in a non-rotated box and checking the position of these boxes to see if they are overlapping or not. This collision detection method is axis-aligned because the collider box is not rotated, so the edges of the box are always aligned with the x, y, or z axis.
 
-## Circle
-Circle collision detection is maybe one of the perhaps the easiest method for detecting if a collision happened.
+## Sphere
+Sphere collision detection is maybe one of the perhaps the easiest method for detecting if a collision happened. A big difference between sphere collision detection and AABB is that spheres are invariant to rotation. For example, there is a cube in a scene and it is rotated 37 degrees on the y-axis the sphere collider does not change. A downside to sphere collision detection is that if works the best if the object itself is spherical. If a cube would use sphere collision detection, it will be less accurate than using AABB collision detection.
 
 # Testing
 In total, four tests will be conducted. One test per collision type (Unity box collider, Unity sphere collider, custom AABB, and custom sphere collision). The Unity box collider and custom AABB will be tested on 3D cubes, and the Unity sphere collider and custom sphere collision will be tested on 3D spheres.
@@ -59,8 +59,13 @@ During these tests, 1000 frames will be recorded for the FPS and the frame lengt
 ![Test4AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/3a7011e7-4560-42b7-893e-5612c8f2e8ea)
 
 # Analysis
+## Test 1
+## Test 2
+## Test 3
+## Test 4
 
 # Conclusion
+[CubeCustomAABBTest1.csv](https://github.com/JdeHaan2001/Collision-Research/files/11833992/CubeCustomAABBTest1.csv)
 
 # Tutorials
 * [Exporting Data to Excel](https://www.youtube.com/watch?v=sU_Y2g1Nidk&t)
