@@ -87,11 +87,20 @@ The average frame length has the same result as the average FPS of the first tes
 
 ## Test session 3
 ### Average FPS
-### Average Frame length
+The results of test session three were super surprising. At the beginning of testing it was not hypothesized that there would be such a big drop in FPS in the second test with 50 cubes in the scene. In the third test, the average FPS dropped even further to about 125 frames per second. In the last two tests the average FPS was not even above 10. Before the hypothesis was made that the average FPS would indeed drop, but it was not expected to drop from 360 FPS to barely 2 FPS.
+
+### Average Frame Length
+The average frame length also confirms that there was a huge drop in FPS. In the last test with 1000 objects, the average frame length was just a little bit more than 0.5 seconds. It took about 15 minutes for this test to be done, since 1000 frames had to be recorded.
 
 ## Test session 4
+### Average FPS
+The test results of this test session was to be expected after doing the third test session. The results are very similar to the third test session, only in this test session the results were a little bit better. The average FPS in the first test was 371 frames and the results in the last test were 2.08 frames per second. This again shows how performance heavy the custom collision detection is compared to the built in Unity collider components.
+
+### Average Frame Length
+Again, the average frame length is conform with the average FPS. The more objects in the scene, the longer the frame length. The frame length went from 0.0027 seconds in the first test to 0.4804 seconds in the last test.
 
 # Conclusion
+Based on the results from 21 tests from four test sessions, one can conclude that the Unity colliders are more efficient than custom scripts with simple custom made AABB or Sphere colliders. There are still a lot of ways to improve the custom collision detection scripts. For example, by improving the way the script get references to all the other objects it needs to check for a collision, and the script can also be improved by checking if there is already a check for collision. That way it would reduce the amount of needed collision checks, since two objects would not both check for a collision but only one would.
 
 # Excel Documents
 ## Base Test
