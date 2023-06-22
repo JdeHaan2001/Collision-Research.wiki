@@ -33,16 +33,20 @@ During these tests, 1000 frames will be recorded for the FPS and the frame lengt
 ![BaseTestFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/3526ef2d-d9c0-4936-aa9b-58a6c02ff77b)
 
 ### Test 1: Cube with Unity box collider
-![Test1AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/b6440d14-d198-47e3-a9df-03be9b18fb24)
-![Test1AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/587aec59-ce35-463f-a073-e212db4c808a)
+![Test1AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/7ee2426e-db75-47c7-ae31-6a8cd733f5da)
+![Test1AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/c72d0c85-c766-45a0-8b89-36d34aa0569b)
 
 ### Test 2: Sphere with Unity sphere collider
+![Test2AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/234846f5-8faa-44d6-b93b-48b3eb249bd9)
+![Test2AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/ced77c97-fc9e-488b-9d80-cc956356d63a)
 
 ### Test 3: Cube with custom AABB collision detection
-![Test3AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/60749bd5-3645-4923-a8ed-05bc92e13a65)
-![Test3AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/c0b076ba-a4a0-43dc-92a8-bad495bee28c)
+![Test3AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/16daf061-9c02-4944-a9c6-893a12e84de9)
+![Test3AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/5fb0c3be-1bb4-41a7-86bf-86ebecadb2fd)
 
 ### Test 4: Sphere with custom sphere collision detection
+![Test4AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/90da5064-f139-41c9-8fac-b275e270cc78)
+![Test4AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/3a7011e7-4560-42b7-893e-5612c8f2e8ea)
 
 # Analysis
 
