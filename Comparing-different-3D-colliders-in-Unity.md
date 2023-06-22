@@ -33,6 +33,8 @@ During these tests, 1000 frames will be recorded for the FPS and the frame lengt
 ![BaseTestFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/3526ef2d-d9c0-4936-aa9b-58a6c02ff77b)
 
 ### Test 1: Cube with Unity box collider
+![Test1AverageFPS](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/b6440d14-d198-47e3-a9df-03be9b18fb24)
+![Test1AverageFrameLength](https://github.com/JdeHaan2001/Collision-Research/assets/43623290/a7459551-95ff-428d-ac2f-2a9b5acbd223)
 
 ### Test 2: Sphere with Unity sphere collider
 
