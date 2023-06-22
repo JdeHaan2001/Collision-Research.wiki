@@ -20,7 +20,17 @@ I will be comparing different types of 3d colliders in Unity, to see how they af
 * Western Digital Blue WD10EZEX 1TB
 * Seasonic M12II EVO 620W
 
-# Method
+# Colliders
+## Unity Colliders
+Unity colliders are one of the many different types of components in Unity. These collider components handle the collision detection between objects which also have a collider component attached to them. The colliders handle collision detection in the physics engine of Unity. For that reason, a Rigidbody component must also be attached to the game object.
+
+Unity has a lot of different types of colliders, for 3D the most commonly used colliders are: Box, sphere, capsule, and mesh colliders. The first three are often called primitive colliders and they will maintain specific shapes (box, sphere, and capsule shapes). A mesh collider works differently than the primitive colliders, because the mesh collider can be customized to a specific shape depending on the mesh of the object. Using the mesh collider will give you more precise collision detection, however it is more performance heavy.
+
+## AABB
+Axis-Aligned Bounding Boxes (AABB) collision detection is one of the easiest algorithms to determine if two (or more) game objects are overlapping or not. The collision detection consist of wrapping game objects in a non-rotated box and checking the position of these boxes to see if they are overlapping or not. This collision detection method is axis-aligned because the collider box is not rotated, so the edges of the box are always aligned with the x, y, or z axis.
+
+## Circle
+Circle collision detection is maybe one of the perhaps the easiest method for detecting if a collision happened.
 
 # Testing
 In total, four tests will be conducted. One test per collision type (Unity box collider, Unity sphere collider, custom AABB, and custom sphere collision). The Unity box collider and custom AABB will be tested on 3D cubes, and the Unity sphere collider and custom sphere collision will be tested on 3D spheres.
@@ -57,3 +67,6 @@ During these tests, 1000 frames will be recorded for the FPS and the frame lengt
 * [Custom Inspector Unity documentation](https://docs.unity3d.com/Manual/editor-CustomEditors.html)
 # Sources
 * [https://docs.unity3d.com/Manual/CollidersOverview.html](https://docs.unity3d.com/Manual/CollidersOverview.html)
+* [https://christopherhilton88.medium.com/colliders-and-triggers-in-unity-understanding-the-basics-7192714f3440#:~:text=Colliders%20are%20Components%20that%20are,one%20of%20the%20game%20objects.](https://christopherhilton88.medium.com/colliders-and-triggers-in-unity-understanding-the-basics-7192714f3440#:~:text=Colliders%20are%20Components%20that%20are,one%20of%20the%20game%20objects.)
+* [https://docs.unity3d.com/560/Documentation/Manual/CollidersOverview.htmlhttps://docs.unity3d.com/560/Documentation/Manual/CollidersOverview.html](https://docs.unity3d.com/560/Documentation/Manual/CollidersOverview.html)
+* [https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_collision_detection](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_collision_detection)
