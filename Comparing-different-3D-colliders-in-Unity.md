@@ -23,9 +23,9 @@ I will be comparing different types of 3d colliders in Unity, to see how they af
 # Method
 
 # Testing
-Four tests will be conducted, one for each collision type (AABB, sphere, box collider, sphere collider). Each collision type will be tested with 2, 50, 100, 500, and 1000 objects.
+In total, four tests will be conducted. One test per collision type (Unity box collider, Unity sphere collider, custom AABB, and custom sphere collision). The Unity box collider and custom AABB will be tested on 3D cubes, and the Unity sphere collider and custom sphere collision will be tested on 3D spheres.
 
-//Explain what data will be tracked
+***
 
 ## First Tests
 
