@@ -60,9 +60,21 @@ During these tests, 1000 frames will be recorded for the FPS and the frame lengt
 
 # Analysis
 ## Base Test
+The base test was a test done to set a baseline for the other tests. The scene, in this test, was empty so there were no objects or colliders so that a good base FPS and frame length could be measured.
 
+The base test had an average FPS of 387.2052 frames and an average frame length of 0.002628 seconds.
 
 ## Test 1
+In the first test cubes with the Unity box collider were used. What can be notices in the test results, is that in the first 3 frames the FPS was almost never above 100 frames. Even if it did go over 100 frames it was only by a couple of frames more.
+
+### Average FPS
+Looking at the first three tests with 2, 50, and 100 objects you can see that the average FPS stays about the same. There is a difference of about 2 frames between the average FPS with 2 objects and with 100 objects. In test four the FPS drops with about 25 FPS and in test five the FPS drops even further with about 32 frames, compared to test number four.
+
+These results are to be expected, the more colliders in the scene the more the performance drops. What was quite interesting, is that the difference between 2 objects in the scene and 1000 objects, is that there is only a drop of 60 FPS. It could have been speculated that there would be a bigger drop in FPS, since 1000 objects would take up a lot of processing power of a computer.
+
+### Average Frame Length
+This result is about the same as the average FPS. The first three tests with two, 50, and 100 objects only have a small difference in frame length. Again, a more noticeable difference can bee seen with test four where there are 500 objects in the scene. The difference in average frame length in test one and five are not that big since it is only a difference of 0.0006 seconds.
+
 ## Test 2
 ## Test 3
 ## Test 4
